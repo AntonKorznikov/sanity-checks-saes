@@ -18,7 +18,11 @@ fi
 
 # shellcheck disable=SC1091
 source "$(conda info --base)/etc/profile.d/conda.sh"
+# conda activate hooks may reference unset vars; nounset off around activate
+export MKL_INTERFACE_LAYER="${MKL_INTERFACE_LAYER:-LP64}"
+set +u
 conda activate "$ENV_NAME"
+set -u
 
 echo "Install a CUDA-matched PyTorch build from https://pytorch.org if needed, e.g.:"
 echo "  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121"
