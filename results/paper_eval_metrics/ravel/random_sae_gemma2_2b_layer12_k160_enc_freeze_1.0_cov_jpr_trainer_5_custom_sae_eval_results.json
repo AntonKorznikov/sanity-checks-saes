@@ -1,0 +1,107 @@
+{
+  "eval_type_id": "ravel",
+  "eval_config": {
+    "entity_attribute_selection": {
+      "city": [
+        "Country",
+        "Continent",
+        "Language"
+      ],
+      "nobel_prize_winner": [
+        "Country of Birth",
+        "Field",
+        "Gender"
+      ]
+    },
+    "top_n_entities": 500,
+    "top_n_templates": 90,
+    "full_dataset_downsample": null,
+    "num_pairs_per_attribute": 5000,
+    "train_test_split": 0.7,
+    "force_dataset_recompute": false,
+    "model_name": "gemma-2-2b",
+    "llm_dtype": "bfloat16",
+    "llm_batch_size": 8,
+    "learning_rate": 0.001,
+    "num_epochs": 2,
+    "train_mdas": false,
+    "n_generated_tokens": 6,
+    "random_seed": 42,
+    "artifact_dir": "artifacts/ravel"
+  },
+  "eval_id": "38d89ace-438b-4492-9ff1-41711381a1cd",
+  "datetime_epoch_millis": 1764071527930,
+  "eval_result_metrics": {
+    "ravel": {
+      "disentanglement_score": 0.4233384188232152,
+      "cause_score": 0.2949249722574883,
+      "isolation_score": 0.551751865388942
+    }
+  },
+  "eval_result_details": [],
+  "sae_bench_commit_hash": "9d44c6c145fa2a66f6d5a87305fa668faa57cd18",
+  "sae_lens_id": "custom_sae",
+  "sae_lens_release_id": "random_sae_gemma2_2b_layer12_k160_enc_freeze_1.0_cov_jpr_trainer_5",
+  "sae_lens_version": "6.22.2",
+  "sae_cfg_dict": {
+    "model_name": "gemma-2-2b",
+    "d_in": 2304,
+    "d_sae": 73728,
+    "hook_layer": 12,
+    "hook_name": "blocks.12.hook_resid_post",
+    "context_size": null,
+    "hook_head_index": null,
+    "architecture": "jumprelu",
+    "apply_b_dec_to_input": null,
+    "finetuning_scaling_factor": null,
+    "activation_fn_str": "",
+    "prepend_bos": true,
+    "normalize_activations": "none",
+    "dtype": "bfloat16",
+    "device": "",
+    "dataset_path": "",
+    "dataset_trust_remote_code": true,
+    "seqpos_slice": [
+      null
+    ],
+    "training_tokens": -100000,
+    "sae_lens_training_version": null,
+    "neuronpedia_id": null
+  },
+  "eval_result_unstructured": {
+    "city_results": {
+      "city_Country": {
+        "cause_score": 0.256837891927952,
+        "isolation_score": 0.357761492338441,
+        "disentangle_score": 0.3072996921331965
+      },
+      "city_Continent": {
+        "cause_score": 0.2676604018146468,
+        "isolation_score": 0.3987645847632121,
+        "disentangle_score": 0.33321249328892943
+      },
+      "city_Language": {
+        "cause_score": 0.27478376580172986,
+        "isolation_score": 0.40080160320641284,
+        "disentangle_score": 0.33779268450407135
+      }
+    },
+    "nobel_prize_winner_results": {
+      "nobel_prize_winner_Country of Birth": {
+        "cause_score": 0.1789250353606789,
+        "isolation_score": 0.7005044136191677,
+        "disentangle_score": 0.4397147244899233
+      },
+      "nobel_prize_winner_Field": {
+        "cause_score": 0.4452753229095853,
+        "isolation_score": 0.7586657946370177,
+        "disentangle_score": 0.6019705587733015
+      },
+      "nobel_prize_winner_Gender": {
+        "cause_score": 0.34606741573033706,
+        "isolation_score": 0.6940133037694013,
+        "disentangle_score": 0.5200403597498692
+      }
+    }
+  }
+}

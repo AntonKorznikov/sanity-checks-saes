@@ -1,0 +1,25 @@
+{
+  "sae_id": "random_sae_gemma2_2b_layer12_april_relu_l1_0p03766392490086496_trainer_1",
+  "n_runs": 3,
+  "n_batches_per_run": 5,
+  "eval_result_metrics": {
+    "reconstruction_quality": {
+      "explained_variance_mean": 0.8432291666666666,
+      "explained_variance_std": 0.0013278696649980965,
+      "explained_variance_values": [
+        0.84140625,
+        0.84375,
+        0.84453125
+      ]
+    },
+    "sparsity": {
+      "l0_mean": 198.4048014322917,
+      "l0_std": 0.20716997341300739,
+      "l0_values": [
+        198.69775390625,
+        198.261962890625,
+        198.2546875
+      ]
+    }
+  }
+}

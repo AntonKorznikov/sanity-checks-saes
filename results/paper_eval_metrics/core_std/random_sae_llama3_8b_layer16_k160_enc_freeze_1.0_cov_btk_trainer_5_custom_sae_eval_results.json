@@ -1,0 +1,25 @@
+{
+  "sae_id": "random_sae_llama3_8b_layer16_k160_enc_freeze_1.0_cov_btk_trainer_5",
+  "n_runs": 3,
+  "n_batches_per_run": 5,
+  "eval_result_metrics": {
+    "reconstruction_quality": {
+      "explained_variance_mean": 0.44140625,
+      "explained_variance_std": 0.0,
+      "explained_variance_values": [
+        0.44140625,
+        0.44140625,
+        0.44140625
+      ]
+    },
+    "sparsity": {
+      "l0_mean": 158.6744384765625,
+      "l0_std": 0.15828621773990678,
+      "l0_values": [
+        158.519189453125,
+        158.61240234375,
+        158.8917236328125
+      ]
+    }
+  }
+}

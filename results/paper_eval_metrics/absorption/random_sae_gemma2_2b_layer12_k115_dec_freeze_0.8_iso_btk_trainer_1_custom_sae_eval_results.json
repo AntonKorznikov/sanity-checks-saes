@@ -1,0 +1,270 @@
+{
+  "eval_type_id": "absorption_first_letter",
+  "eval_config": {
+    "model_name": "gemma-2-2b",
+    "random_seed": 42,
+    "f1_jump_threshold": 0.03,
+    "max_k_value": 10,
+    "prompt_template": "{word} has the first letter:",
+    "prompt_token_pos": -6,
+    "llm_batch_size": 32,
+    "llm_dtype": "bfloat16",
+    "k_sparse_probe_l1_decay": 0.01,
+    "k_sparse_probe_batch_size": 4096,
+    "k_sparse_probe_num_epochs": 50,
+    "min_GT_probe_f1": 0.6,
+    "min_feats_for_eval": 20
+  },
+  "eval_id": "f0e8f392-5f7f-4c96-9897-831555cdc38e",
+  "datetime_epoch_millis": 1764450467732,
+  "eval_result_metrics": {
+    "mean": {
+      "mean_absorption_fraction_score": 0.23136140937338345,
+      "mean_full_absorption_score": 0.21894623297100346,
+      "mean_num_split_features": 1.6538461538461537,
+      "std_dev_absorption_fraction_score": 0.09903597865991075,
+      "std_dev_full_absorption_score": 0.1681568198667657,
+      "std_dev_num_split_features": 0.9774377808252632
+    }
+  },
+  "eval_result_details": [
+    {
+      "first_letter": "a",
+      "mean_absorption_fraction": 0.12602116063116497,
+      "full_absorption_rate": 0.30959752321981426,
+      "num_full_absorption": 800,
+      "num_probe_true_positives": 2584,
+      "num_split_features": 3
+    },
+    {
+      "first_letter": "b",
+      "mean_absorption_fraction": 0.31321679116372875,
+      "full_absorption_rate": 0.4270639354438237,
+      "num_full_absorption": 688,
+      "num_probe_true_positives": 1611,
+      "num_split_features": 4
+    },
+    {
+      "first_letter": "c",
+      "mean_absorption_fraction": 0.1199365127832946,
+      "full_absorption_rate": 0.4872622891998565,
+      "num_full_absorption": 1358,
+      "num_probe_true_positives": 2787,
+      "num_split_features": 2
+    },
+    {
+      "first_letter": "d",
+      "mean_absorption_fraction": 0.31264394904031007,
+      "full_absorption_rate": 0.3771604938271605,
+      "num_full_absorption": 611,
+      "num_probe_true_positives": 1620,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "e",
+      "mean_absorption_fraction": 0.16080007374693553,
+      "full_absorption_rate": 0.2566204287515763,
+      "num_full_absorption": 407,
+      "num_probe_true_positives": 1586,
+      "num_split_features": 4
+    },
+    {
+      "first_letter": "f",
+      "mean_absorption_fraction": 0.17897916557728125,
+      "full_absorption_rate": 0.2238562091503268,
+      "num_full_absorption": 274,
+      "num_probe_true_positives": 1224,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "g",
+      "mean_absorption_fraction": 0.27363748197151366,
+      "full_absorption_rate": 0.19004524886877827,
+      "num_full_absorption": 210,
+      "num_probe_true_positives": 1105,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "h",
+      "mean_absorption_fraction": 0.15025450816512567,
+      "full_absorption_rate": 0.08796764408493428,
+      "num_full_absorption": 87,
+      "num_probe_true_positives": 989,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "i",
+      "mean_absorption_fraction": 0.29009376054413083,
+      "full_absorption_rate": 0.3112817483756645,
+      "num_full_absorption": 527,
+      "num_probe_true_positives": 1693,
+      "num_split_features": 3
+    },
+    {
+      "first_letter": "j",
+      "mean_absorption_fraction": 0.0709575406053908,
+      "full_absorption_rate": 0.011764705882352941,
+      "num_full_absorption": 5,
+      "num_probe_true_positives": 425,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "k",
+      "mean_absorption_fraction": 0.32508252086369727,
+      "full_absorption_rate": 0.01624815361890694,
+      "num_full_absorption": 11,
+      "num_probe_true_positives": 677,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "l",
+      "mean_absorption_fraction": 0.19374190375608508,
+      "full_absorption_rate": 0.13583333333333333,
+      "num_full_absorption": 163,
+      "num_probe_true_positives": 1200,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "m",
+      "mean_absorption_fraction": 0.1526272433015628,
+      "full_absorption_rate": 0.30089485458612975,
+      "num_full_absorption": 538,
+      "num_probe_true_positives": 1788,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "n",
+      "mean_absorption_fraction": 0.21675716716074409,
+      "full_absorption_rate": 0.1234866828087167,
+      "num_full_absorption": 102,
+      "num_probe_true_positives": 826,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "o",
+      "mean_absorption_fraction": 0.23156371977764373,
+      "full_absorption_rate": 0.15615615615615616,
+      "num_full_absorption": 156,
+      "num_probe_true_positives": 999,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "p",
+      "mean_absorption_fraction": 0.1385438791423007,
+      "full_absorption_rate": 0.40563620836891545,
+      "num_full_absorption": 950,
+      "num_probe_true_positives": 2342,
+      "num_split_features": 2
+    },
+    {
+      "first_letter": "q",
+      "mean_absorption_fraction": 0.34124825941961323,
+      "full_absorption_rate": 0.02631578947368421,
+      "num_full_absorption": 5,
+      "num_probe_true_positives": 190,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "r",
+      "mean_absorption_fraction": 0.3343179896260156,
+      "full_absorption_rate": 0.48375451263537905,
+      "num_full_absorption": 804,
+      "num_probe_true_positives": 1662,
+      "num_split_features": 3
+    },
+    {
+      "first_letter": "s",
+      "mean_absorption_fraction": 0.3566693208356443,
+      "full_absorption_rate": 0.5874423554451933,
+      "num_full_absorption": 1656,
+      "num_probe_true_positives": 2819,
+      "num_split_features": 2
+    },
+    {
+      "first_letter": "t",
+      "mean_absorption_fraction": 0.2756549347684806,
+      "full_absorption_rate": 0.23339110340843444,
+      "num_full_absorption": 404,
+      "num_probe_true_positives": 1731,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "u",
+      "mean_absorption_fraction": 0.23651014110236185,
+      "full_absorption_rate": 0.18055555555555555,
+      "num_full_absorption": 143,
+      "num_probe_true_positives": 792,
+      "num_split_features": 2
+    },
+    {
+      "first_letter": "v",
+      "mean_absorption_fraction": 0.20113100138383108,
+      "full_absorption_rate": 0.07566204287515763,
+      "num_full_absorption": 60,
+      "num_probe_true_positives": 793,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "w",
+      "mean_absorption_fraction": 0.4348978161538488,
+      "full_absorption_rate": 0.22518518518518518,
+      "num_full_absorption": 152,
+      "num_probe_true_positives": 675,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "x",
+      "mean_absorption_fraction": 0.3242552643707733,
+      "full_absorption_rate": 0.0,
+      "num_full_absorption": 0,
+      "num_probe_true_positives": 98,
+      "num_split_features": 1
+    },
+    {
+      "first_letter": "y",
+      "mean_absorption_fraction": 0.015773102728566465,
+      "full_absorption_rate": 0.025806451612903226,
+      "num_full_absorption": 4,
+      "num_probe_true_positives": 155,
+      "num_split_features": 2
+    },
+    {
+      "first_letter": "z",
+      "mean_absorption_fraction": 0.24008143508792507,
+      "full_absorption_rate": 0.03361344537815126,
+      "num_full_absorption": 8,
+      "num_probe_true_positives": 238,
+      "num_split_features": 1
+    }
+  ],
+  "sae_bench_commit_hash": "9d44c6c145fa2a66f6d5a87305fa668faa57cd18",
+  "sae_lens_id": "custom_sae",
+  "sae_lens_release_id": "random_sae_gemma2_2b_layer12_k115_dec_freeze_0.8_iso_btk_trainer_1",
+  "sae_lens_version": "6.22.2",
+  "sae_cfg_dict": {
+    "model_name": "gemma-2-2b",
+    "d_in": 2304,
+    "d_sae": 73728,
+    "hook_layer": 12,
+    "hook_name": "blocks.12.hook_resid_post",
+    "context_size": null,
+    "hook_head_index": null,
+    "architecture": "batch_topk",
+    "apply_b_dec_to_input": null,
+    "finetuning_scaling_factor": null,
+    "activation_fn_str": "",
+    "prepend_bos": true,
+    "normalize_activations": "none",
+    "dtype": "bfloat16",
+    "device": "",
+    "dataset_path": "",
+    "dataset_trust_remote_code": true,
+    "seqpos_slice": [
+      null
+    ],
+    "training_tokens": -100000,
+    "sae_lens_training_version": null,
+    "neuronpedia_id": null
+  },
+  "eval_result_unstructured": null
+}

@@ -1,0 +1,37 @@
+{
+    "trainer": {
+        "trainer_class": "BatchTopKTrainerUnified",
+        "dict_class": "BatchTopKSAEUnified",
+        "lr": 0.0001,
+        "steps": 122071,
+        "auxk_alpha": 0.03125,
+        "warmup_steps": 0,
+        "decay_start": null,
+        "threshold_beta": 0.999,
+        "threshold_start_step": 1000,
+        "seed": 42,
+        "activation_dim": 2304,
+        "dict_size": 73728,
+        "k": 320,
+        "device": "cuda:0",
+        "layer": 12,
+        "lm_name": "google/gemma-2-2b",
+        "wandb_name": "gemma2_2b_layer12_k320_dec_freeze_0.0_iso_btk_trainer_0",
+        "submodule_name": "resid_post_layer_12",
+        "freeze_encoder": false,
+        "cos_sim_threshold": 0.0,
+        "init_method": "isotropic"
+    },
+    "buffer": {
+        "d_submodule": 2304,
+        "io": "out",
+        "n_ctxs": 800,
+        "ctx_len": 512,
+        "refresh_batch_size": 512,
+        "out_batch_size": 4096,
+        "device": "cuda:0",
+        "remove_bos": true,
+        "remove_eos": true,
+        "remove_all_specials": true
+    }
+}

@@ -1,0 +1,4 @@
+# Rename/copy to openai_api_key.txt in this directory (single line, no quotes).
+# Used only when running autointerp evaluations.
+# DO NOT commit the real file.
+sk-your-openai-api-key-here

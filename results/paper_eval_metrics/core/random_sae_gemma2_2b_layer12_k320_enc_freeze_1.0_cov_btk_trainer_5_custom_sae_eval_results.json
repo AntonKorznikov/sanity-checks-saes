@@ -1,0 +1,99 @@
+{
+  "eval_type_id": "core",
+  "eval_config": {
+    "model_name": "gemma-2-2b",
+    "llm_dtype": "bfloat16",
+    "batch_size_prompts": 16,
+    "n_eval_reconstruction_batches": 200,
+    "n_eval_sparsity_variance_batches": 2000,
+    "dataset": "Skylion007/openwebtext",
+    "context_size": 512,
+    "compute_kl": true,
+    "compute_ce_loss": true,
+    "compute_l2_norms": true,
+    "compute_sparsity_metrics": true,
+    "compute_variance_metrics": true,
+    "compute_featurewise_density_statistics": true,
+    "compute_featurewise_weight_based_metrics": true,
+    "exclude_special_tokens_from_reconstruction": true,
+    "use_training_buffer_for_variance": false,
+    "verbose": false
+  },
+  "eval_id": "ddb0a7f6-75c8-42d3-ac69-d8168b135fdc",
+  "datetime_epoch_millis": 1764225226812,
+  "eval_result_metrics": {
+    "model_behavior_preservation": {
+      "kl_div_score": 0.5213414634146342,
+      "kl_div_with_ablation": 10.25,
+      "kl_div_with_sae": 4.90625
+    },
+    "model_performance_preservation": {
+      "ce_loss_score": 0.5142857142857142,
+      "ce_loss_with_ablation": 12.4375,
+      "ce_loss_with_sae": 7.375,
+      "ce_loss_without_sae": 2.59375
+    },
+    "reconstruction_quality": {
+      "explained_variance": 0.1904296875,
+      "explained_variance_legacy": 0.1767578125,
+      "explained_variance_old_saebench": 0.4921875,
+      "explained_variance_training_matched": 0.0,
+      "l0_training_matched": 0.0,
+      "mse": 1.3984375,
+      "cossim": 0.703125
+    },
+    "shrinkage": {
+      "l2_norm_in": 146.0,
+      "l2_norm_out": 106.0,
+      "l2_ratio": 0.71484375,
+      "relative_reconstruction_bias": 1.109375
+    },
+    "sparsity": {
+      "l0": 291.22003173828125,
+      "l1": 1224.0
+    },
+    "token_stats": {
+      "total_tokens_eval_reconstruction": 1638400,
+      "total_tokens_eval_sparsity_variance": 16384000
+    },
+    "misc_metrics": {
+      "freq_over_1_percent": 0.0970323383808136,
+      "freq_over_10_percent": 0.00048828125,
+      "normalized_freq_over_1_percent": 0.6716592311859131,
+      "normalized_freq_over_10_percent": 0.013622148893773556,
+      "average_max_encoder_cosine_sim": 0.3390476405620575,
+      "average_max_decoder_cosine_sim": 0.21960528194904327,
+      "frac_alive": 0.8629421591758728
+    }
+  },
+  "sae_bench_commit_hash": "9d44c6c145fa2a66f6d5a87305fa668faa57cd18",
+  "sae_lens_id": "custom_sae",
+  "sae_lens_release_id": "random_sae_gemma2_2b_layer12_k320_enc_freeze_1.0_cov_btk_trainer_5",
+  "sae_lens_version": "6.22.2",
+  "sae_cfg_dict": {
+    "model_name": "gemma-2-2b",
+    "d_in": 2304,
+    "d_sae": 73728,
+    "hook_layer": 12,
+    "hook_name": "blocks.12.hook_resid_post",
+    "context_size": null,
+    "hook_head_index": null,
+    "architecture": "batch_topk",
+    "apply_b_dec_to_input": null,
+    "finetuning_scaling_factor": null,
+    "activation_fn_str": "",
+    "prepend_bos": true,
+    "normalize_activations": "none",
+    "dtype": "bfloat16",
+    "device": "",
+    "dataset_path": "",
+    "dataset_trust_remote_code": true,
+    "seqpos_slice": [
+      null
+    ],
+    "training_tokens": -100000,
+    "sae_lens_training_version": null,
+    "neuronpedia_id": null
+  },
+  "eval_result_unstructured": {}
+}

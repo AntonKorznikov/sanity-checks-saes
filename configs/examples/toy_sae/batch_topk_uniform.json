@@ -1,0 +1,17 @@
+{
+  "steps": 500000,
+  "batch_size": 4096,
+  "act_size": 100,
+  "dict_size": 3200,
+  "k": 20,
+  "lr": 0.001,
+  "seed": 0,
+  "device": "cuda",
+  "sae_type": "batch_topk",
+  "data_variant": "uniform",
+  "bandwidth": 0.001,
+  "target_l0": 20.0,
+  "l1_coeff": 0.0,
+  "normalize_activations": true,
+  "norm_factor": 4.759033435329744
+}

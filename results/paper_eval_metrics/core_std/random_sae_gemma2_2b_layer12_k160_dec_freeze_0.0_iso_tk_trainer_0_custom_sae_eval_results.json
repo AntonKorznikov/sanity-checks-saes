@@ -1,0 +1,25 @@
+{
+  "sae_id": "random_sae_gemma2_2b_layer12_k160_dec_freeze_0.0_iso_tk_trainer_0",
+  "n_runs": 3,
+  "n_batches_per_run": 5,
+  "eval_result_metrics": {
+    "reconstruction_quality": {
+      "explained_variance_mean": 0.8622395833333334,
+      "explained_variance_std": 0.0003682847818680249,
+      "explained_variance_values": [
+        0.86171875,
+        0.8625,
+        0.8625
+      ]
+    },
+    "sparsity": {
+      "l0_mean": 159.97381998697918,
+      "l0_std": 0.002718732383151648,
+      "l0_values": [
+        159.9776611328125,
+        159.9717529296875,
+        159.9720458984375
+      ]
+    }
+  }
+}

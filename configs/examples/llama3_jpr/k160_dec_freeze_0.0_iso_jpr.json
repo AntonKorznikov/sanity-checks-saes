@@ -1,0 +1,35 @@
+{
+    "trainer": {
+        "trainer_class": "JumpReluTrainerUnified",
+        "dict_class": "JumpReluAutoEncoderUnified",
+        "lr": 0.0001,
+        "steps": 122071,
+        "seed": 42,
+        "activation_dim": 4096,
+        "dict_size": 73728,
+        "device": "cuda:0",
+        "layer": 16,
+        "lm_name": "meta-llama/Meta-Llama-3-8B",
+        "wandb_name": "llama3_8b_layer16_k160_dec_freeze_0.0_iso_jpr_trainer_0",
+        "submodule_name": "resid_post_layer_16",
+        "bandwidth": 0.001,
+        "sparsity_penalty": 1.0,
+        "sparsity_warmup_steps": 5000,
+        "target_l0": 160,
+        "freeze_encoder": false,
+        "cos_sim_threshold": 0.0,
+        "init_method": "isotropic"
+    },
+    "buffer": {
+        "d_submodule": 4096,
+        "io": "out",
+        "n_ctxs": 800,
+        "ctx_len": 512,
+        "refresh_batch_size": 64,
+        "out_batch_size": 4096,
+        "device": "cuda:0",
+        "remove_bos": true,
+        "remove_eos": true,
+        "remove_all_specials": true
+    }
+}

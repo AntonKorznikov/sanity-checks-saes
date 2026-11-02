@@ -1,0 +1,25 @@
+{
+  "sae_id": "random_sae_llama3_8b_layer16_k160_dec_freeze_0.0_iso_btk_trainer_0",
+  "n_runs": 3,
+  "n_batches_per_run": 5,
+  "eval_result_metrics": {
+    "reconstruction_quality": {
+      "explained_variance_mean": 0.8203125,
+      "explained_variance_std": 0.0,
+      "explained_variance_values": [
+        0.8203125,
+        0.8203125,
+        0.8203125
+      ]
+    },
+    "sparsity": {
+      "l0_mean": 151.475830078125,
+      "l0_std": 0.06734712254457015,
+      "l0_values": [
+        151.5582275390625,
+        151.4760009765625,
+        151.39326171875
+      ]
+    }
+  }
+}

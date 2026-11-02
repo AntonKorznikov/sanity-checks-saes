@@ -1,0 +1,670 @@
+{
+  "eval_type_id": "sparse_probing",
+  "eval_config": {
+    "random_seed": 42,
+    "dataset_names": [
+      "LabHC/bias_in_bios_class_set1",
+      "LabHC/bias_in_bios_class_set2",
+      "LabHC/bias_in_bios_class_set3",
+      "canrager/amazon_reviews_mcauley_1and5",
+      "canrager/amazon_reviews_mcauley_1and5_sentiment",
+      "codeparrot/github-code",
+      "fancyzhx/ag_news",
+      "Helsinki-NLP/europarl"
+    ],
+    "probe_train_set_size": 4000,
+    "probe_test_set_size": 1000,
+    "context_length": 128,
+    "sae_batch_size": 125,
+    "llm_batch_size": 32,
+    "llm_dtype": "bfloat16",
+    "model_name": "gemma-2-2b",
+    "k_values": [
+      1,
+      2,
+      5
+    ],
+    "lower_vram_usage": false
+  },
+  "eval_id": "d0b98528-6b63-4d52-92a7-5137f0008553",
+  "datetime_epoch_millis": 1764208512404,
+  "eval_result_metrics": {
+    "llm": {
+      "llm_test_accuracy": 0.9593812972307206,
+      "llm_top_1_test_accuracy": 0.6555249999999999,
+      "llm_top_2_test_accuracy": 0.7180562500000001,
+      "llm_top_5_test_accuracy": 0.78026875,
+      "llm_top_10_test_accuracy": null,
+      "llm_top_20_test_accuracy": null,
+      "llm_top_50_test_accuracy": null,
+      "llm_top_100_test_accuracy": null
+    },
+    "sae": {
+      "sae_test_accuracy": 0.9606562957167625,
+      "sae_top_1_test_accuracy": 0.7027937500000001,
+      "sae_top_2_test_accuracy": 0.7507875,
+      "sae_top_5_test_accuracy": 0.8023062500000001,
+      "sae_top_10_test_accuracy": null,
+      "sae_top_20_test_accuracy": null,
+      "sae_top_50_test_accuracy": null,
+      "sae_top_100_test_accuracy": null
+    }
+  },
+  "eval_result_details": [
+    {
+      "dataset_name": "LabHC/bias_in_bios_class_set1_results",
+      "llm_test_accuracy": 0.966800057888031,
+      "llm_top_1_test_accuracy": 0.6397999999999999,
+      "llm_top_2_test_accuracy": 0.6954,
+      "llm_top_5_test_accuracy": 0.7869999999999999,
+      "llm_top_10_test_accuracy": null,
+      "llm_top_20_test_accuracy": null,
+      "llm_top_50_test_accuracy": null,
+      "llm_top_100_test_accuracy": null,
+      "sae_test_accuracy": 0.9684000372886657,
+      "sae_top_1_test_accuracy": 0.7384000000000001,
+      "sae_top_2_test_accuracy": 0.7916000000000001,
+      "sae_top_5_test_accuracy": 0.8320000000000001,
+      "sae_top_10_test_accuracy": null,
+      "sae_top_20_test_accuracy": null,
+      "sae_top_50_test_accuracy": null,
+      "sae_top_100_test_accuracy": null
+    },
+    {
+      "dataset_name": "LabHC/bias_in_bios_class_set2_results",
+      "llm_test_accuracy": 0.9534000396728516,
+      "llm_top_1_test_accuracy": 0.668,
+      "llm_top_2_test_accuracy": 0.714,
+      "llm_top_5_test_accuracy": 0.7636,
+      "llm_top_10_test_accuracy": null,
+      "llm_top_20_test_accuracy": null,
+      "llm_top_50_test_accuracy": null,
+      "llm_top_100_test_accuracy": null,
+      "sae_test_accuracy": 0.955400037765503,
+      "sae_top_1_test_accuracy": 0.7484,
+      "sae_top_2_test_accuracy": 0.7604,
+      "sae_top_5_test_accuracy": 0.7891999999999999,
+      "sae_top_10_test_accuracy": null,
+      "sae_top_20_test_accuracy": null,
+      "sae_top_50_test_accuracy": null,
+      "sae_top_100_test_accuracy": null
+    },
+    {
+      "dataset_name": "LabHC/bias_in_bios_class_set3_results",
+      "llm_test_accuracy": 0.9324000477790833,
+      "llm_top_1_test_accuracy": 0.6992,
+      "llm_top_2_test_accuracy": 0.737,
+      "llm_top_5_test_accuracy": 0.7556,
+      "llm_top_10_test_accuracy": null,
+      "llm_top_20_test_accuracy": null,
+      "llm_top_50_test_accuracy": null,
+      "llm_top_100_test_accuracy": null,
+      "sae_test_accuracy": 0.9354000449180603,
+      "sae_top_1_test_accuracy": 0.7254000000000002,
+      "sae_top_2_test_accuracy": 0.7564000000000001,
+      "sae_top_5_test_accuracy": 0.7892,
+      "sae_top_10_test_accuracy": null,
+      "sae_top_20_test_accuracy": null,
+      "sae_top_50_test_accuracy": null,
+      "sae_top_100_test_accuracy": null
+    },
+    {
+      "dataset_name": "canrager/amazon_reviews_mcauley_1and5_results",
+      "llm_test_accuracy": 0.9160000443458557,
+      "llm_top_1_test_accuracy": 0.6009999999999999,
+      "llm_top_2_test_accuracy": 0.643,
+      "llm_top_5_test_accuracy": 0.6734,
+      "llm_top_10_test_accuracy": null,
+      "llm_top_20_test_accuracy": null,
+      "llm_top_50_test_accuracy": null,
+      "llm_top_100_test_accuracy": null,
+      "sae_test_accuracy": 0.920400059223175,
+      "sae_top_1_test_accuracy": 0.6245999999999999,
+      "sae_top_2_test_accuracy": 0.7050000000000001,
+      "sae_top_5_test_accuracy": 0.7556,
+      "sae_top_10_test_accuracy": null,
+      "sae_top_20_test_accuracy": null,
+      "sae_top_50_test_accuracy": null,
+      "sae_top_100_test_accuracy": null
+    },
+    {
+      "dataset_name": "canrager/amazon_reviews_mcauley_1and5_sentiment_results",
+      "llm_test_accuracy": 0.9815000593662262,
+      "llm_top_1_test_accuracy": 0.673,
+      "llm_top_2_test_accuracy": 0.724,
+      "llm_top_5_test_accuracy": 0.766,
+      "llm_top_10_test_accuracy": null,
+      "llm_top_20_test_accuracy": null,
+      "llm_top_50_test_accuracy": null,
+      "llm_top_100_test_accuracy": null,
+      "sae_test_accuracy": 0.9765000641345978,
+      "sae_top_1_test_accuracy": 0.671,
+      "sae_top_2_test_accuracy": 0.734,
+      "sae_top_5_test_accuracy": 0.825,
+      "sae_top_10_test_accuracy": null,
+      "sae_top_20_test_accuracy": null,
+      "sae_top_50_test_accuracy": null,
+      "sae_top_100_test_accuracy": null
+    },
+    {
+      "dataset_name": "codeparrot/github-code_results",
+      "llm_test_accuracy": 0.9718000411987304,
+      "llm_top_1_test_accuracy": 0.6556,
+      "llm_top_2_test_accuracy": 0.6944000000000001,
+      "llm_top_5_test_accuracy": 0.7622,
+      "llm_top_10_test_accuracy": null,
+      "llm_top_20_test_accuracy": null,
+      "llm_top_50_test_accuracy": null,
+      "llm_top_100_test_accuracy": null,
+      "sae_test_accuracy": 0.9716000556945801,
+      "sae_top_1_test_accuracy": 0.6952,
+      "sae_top_2_test_accuracy": 0.7462,
+      "sae_top_5_test_accuracy": 0.7790000000000001,
+      "sae_top_10_test_accuracy": null,
+      "sae_top_20_test_accuracy": null,
+      "sae_top_50_test_accuracy": null,
+      "sae_top_100_test_accuracy": null
+    },
+    {
+      "dataset_name": "fancyzhx/ag_news_results",
+      "llm_test_accuracy": 0.9537500441074371,
+      "llm_top_1_test_accuracy": 0.6720000000000002,
+      "llm_top_2_test_accuracy": 0.75825,
+      "llm_top_5_test_accuracy": 0.82075,
+      "llm_top_10_test_accuracy": null,
+      "llm_top_20_test_accuracy": null,
+      "llm_top_50_test_accuracy": null,
+      "llm_top_100_test_accuracy": null,
+      "sae_test_accuracy": 0.9577500522136688,
+      "sae_top_1_test_accuracy": 0.68775,
+      "sae_top_2_test_accuracy": 0.7434999999999999,
+      "sae_top_5_test_accuracy": 0.80325,
+      "sae_top_10_test_accuracy": null,
+      "sae_top_20_test_accuracy": null,
+      "sae_top_50_test_accuracy": null,
+      "sae_top_100_test_accuracy": null
+    },
+    {
+      "dataset_name": "Helsinki-NLP/europarl_results",
+      "llm_test_accuracy": 0.9994000434875489,
+      "llm_top_1_test_accuracy": 0.6356,
+      "llm_top_2_test_accuracy": 0.7784,
+      "llm_top_5_test_accuracy": 0.9136000000000001,
+      "llm_top_10_test_accuracy": null,
+      "llm_top_20_test_accuracy": null,
+      "llm_top_50_test_accuracy": null,
+      "llm_top_100_test_accuracy": null,
+      "sae_test_accuracy": 0.9998000144958497,
+      "sae_top_1_test_accuracy": 0.7316,
+      "sae_top_2_test_accuracy": 0.7692,
+      "sae_top_5_test_accuracy": 0.8452,
+      "sae_top_10_test_accuracy": null,
+      "sae_top_20_test_accuracy": null,
+      "sae_top_50_test_accuracy": null,
+      "sae_top_100_test_accuracy": null
+    }
+  ],
+  "sae_bench_commit_hash": "9d44c6c145fa2a66f6d5a87305fa668faa57cd18",
+  "sae_lens_id": "custom_sae",
+  "sae_lens_release_id": "random_sae_gemma2_2b_layer12_k320_dec_freeze_1.0_cov_btk_trainer_3",
+  "sae_lens_version": "6.22.2",
+  "sae_cfg_dict": {
+    "model_name": "gemma-2-2b",
+    "d_in": 2304,
+    "d_sae": 73728,
+    "hook_layer": 12,
+    "hook_name": "blocks.12.hook_resid_post",
+    "context_size": null,
+    "hook_head_index": null,
+    "architecture": "batch_topk",
+    "apply_b_dec_to_input": null,
+    "finetuning_scaling_factor": null,
+    "activation_fn_str": "",
+    "prepend_bos": true,
+    "normalize_activations": "none",
+    "dtype": "bfloat16",
+    "device": "",
+    "dataset_path": "",
+    "dataset_trust_remote_code": true,
+    "seqpos_slice": [
+      null
+    ],
+    "training_tokens": -100000,
+    "sae_lens_training_version": null,
+    "neuronpedia_id": null
+  },
+  "eval_result_unstructured": {
+    "LabHC/bias_in_bios_class_set1_results": {
+      "sae_test_accuracy": {
+        "0": 0.9490000605583191,
+        "1": 0.9640000462532043,
+        "2": 0.956000030040741,
+        "6": 0.9930000305175781,
+        "9": 0.9800000190734863
+      },
+      "llm_test_accuracy": {
+        "0": 0.9510000348091125,
+        "1": 0.9670000672340393,
+        "2": 0.9530000686645508,
+        "6": 0.987000048160553,
+        "9": 0.9760000705718994
+      },
+      "llm_top_1_test_accuracy": {
+        "0": 0.577,
+        "1": 0.613,
+        "2": 0.662,
+        "6": 0.787,
+        "9": 0.56
+      },
+      "llm_top_2_test_accuracy": {
+        "0": 0.574,
+        "1": 0.66,
+        "2": 0.718,
+        "6": 0.811,
+        "9": 0.714
+      },
+      "llm_top_5_test_accuracy": {
+        "0": 0.713,
+        "1": 0.711,
+        "2": 0.755,
+        "6": 0.895,
+        "9": 0.861
+      },
+      "sae_top_1_test_accuracy": {
+        "0": 0.665,
+        "1": 0.704,
+        "2": 0.707,
+        "6": 0.887,
+        "9": 0.729
+      },
+      "sae_top_2_test_accuracy": {
+        "0": 0.733,
+        "1": 0.718,
+        "2": 0.798,
+        "6": 0.912,
+        "9": 0.797
+      },
+      "sae_top_5_test_accuracy": {
+        "0": 0.76,
+        "1": 0.764,
+        "2": 0.816,
+        "6": 0.925,
+        "9": 0.895
+      }
+    },
+    "LabHC/bias_in_bios_class_set2_results": {
+      "sae_test_accuracy": {
+        "11": 0.9630000591278076,
+        "13": 0.9520000219345093,
+        "14": 0.9650000333786011,
+        "18": 0.9270000457763672,
+        "19": 0.9700000286102295
+      },
+      "llm_test_accuracy": {
+        "11": 0.9660000205039978,
+        "13": 0.9470000267028809,
+        "14": 0.9610000252723694,
+        "18": 0.9310000538825989,
+        "19": 0.9620000720024109
+      },
+      "llm_top_1_test_accuracy": {
+        "11": 0.551,
+        "13": 0.665,
+        "14": 0.631,
+        "18": 0.702,
+        "19": 0.791
+      },
+      "llm_top_2_test_accuracy": {
+        "11": 0.696,
+        "13": 0.725,
+        "14": 0.667,
+        "18": 0.72,
+        "19": 0.762
+      },
+      "llm_top_5_test_accuracy": {
+        "11": 0.794,
+        "13": 0.75,
+        "14": 0.716,
+        "18": 0.727,
+        "19": 0.831
+      },
+      "sae_top_1_test_accuracy": {
+        "11": 0.741,
+        "13": 0.753,
+        "14": 0.745,
+        "18": 0.677,
+        "19": 0.826
+      },
+      "sae_top_2_test_accuracy": {
+        "11": 0.782,
+        "13": 0.754,
+        "14": 0.748,
+        "18": 0.693,
+        "19": 0.825
+      },
+      "sae_top_5_test_accuracy": {
+        "11": 0.795,
+        "13": 0.753,
+        "14": 0.808,
+        "18": 0.741,
+        "19": 0.849
+      }
+    },
+    "LabHC/bias_in_bios_class_set3_results": {
+      "sae_test_accuracy": {
+        "20": 0.9640000462532043,
+        "21": 0.9280000329017639,
+        "22": 0.9220000505447388,
+        "25": 0.968000054359436,
+        "26": 0.8950000405311584
+      },
+      "llm_test_accuracy": {
+        "20": 0.9620000720024109,
+        "21": 0.921000063419342,
+        "22": 0.9140000343322754,
+        "25": 0.9640000462532043,
+        "26": 0.9010000228881836
+      },
+      "llm_top_1_test_accuracy": {
+        "20": 0.728,
+        "21": 0.76,
+        "22": 0.661,
+        "25": 0.708,
+        "26": 0.639
+      },
+      "llm_top_2_test_accuracy": {
+        "20": 0.808,
+        "21": 0.764,
+        "22": 0.665,
+        "25": 0.766,
+        "26": 0.682
+      },
+      "llm_top_5_test_accuracy": {
+        "20": 0.872,
+        "21": 0.769,
+        "22": 0.672,
+        "25": 0.786,
+        "26": 0.679
+      },
+      "sae_top_1_test_accuracy": {
+        "20": 0.827,
+        "21": 0.657,
+        "22": 0.671,
+        "25": 0.805,
+        "26": 0.667
+      },
+      "sae_top_2_test_accuracy": {
+        "20": 0.843,
+        "21": 0.725,
+        "22": 0.689,
+        "25": 0.845,
+        "26": 0.68
+      },
+      "sae_top_5_test_accuracy": {
+        "20": 0.836,
+        "21": 0.81,
+        "22": 0.774,
+        "25": 0.858,
+        "26": 0.668
+      }
+    },
+    "canrager/amazon_reviews_mcauley_1and5_results": {
+      "sae_test_accuracy": {
+        "1": 0.9480000734329224,
+        "2": 0.940000057220459,
+        "3": 0.921000063419342,
+        "5": 0.9170000553131104,
+        "6": 0.8760000467300415
+      },
+      "llm_test_accuracy": {
+        "1": 0.9500000476837158,
+        "2": 0.9290000200271606,
+        "3": 0.9160000681877136,
+        "5": 0.9220000505447388,
+        "6": 0.8630000352859497
+      },
+      "llm_top_1_test_accuracy": {
+        "1": 0.647,
+        "2": 0.593,
+        "3": 0.596,
+        "5": 0.583,
+        "6": 0.586
+      },
+      "llm_top_2_test_accuracy": {
+        "1": 0.733,
+        "2": 0.642,
+        "3": 0.613,
+        "5": 0.614,
+        "6": 0.613
+      },
+      "llm_top_5_test_accuracy": {
+        "1": 0.778,
+        "2": 0.652,
+        "3": 0.622,
+        "5": 0.642,
+        "6": 0.673
+      },
+      "sae_top_1_test_accuracy": {
+        "1": 0.633,
+        "2": 0.641,
+        "3": 0.622,
+        "5": 0.598,
+        "6": 0.629
+      },
+      "sae_top_2_test_accuracy": {
+        "1": 0.744,
+        "2": 0.769,
+        "3": 0.692,
+        "5": 0.652,
+        "6": 0.668
+      },
+      "sae_top_5_test_accuracy": {
+        "1": 0.828,
+        "2": 0.791,
+        "3": 0.728,
+        "5": 0.706,
+        "6": 0.725
+      }
+    },
+    "canrager/amazon_reviews_mcauley_1and5_sentiment_results": {
+      "sae_test_accuracy": {
+        "1.0": 0.9760000705718994,
+        "5.0": 0.9770000576972961
+      },
+      "llm_test_accuracy": {
+        "1.0": 0.9810000658035278,
+        "5.0": 0.9820000529289246
+      },
+      "llm_top_1_test_accuracy": {
+        "1.0": 0.673,
+        "5.0": 0.673
+      },
+      "llm_top_2_test_accuracy": {
+        "1.0": 0.724,
+        "5.0": 0.724
+      },
+      "llm_top_5_test_accuracy": {
+        "1.0": 0.766,
+        "5.0": 0.766
+      },
+      "sae_top_1_test_accuracy": {
+        "1.0": 0.671,
+        "5.0": 0.671
+      },
+      "sae_top_2_test_accuracy": {
+        "1.0": 0.734,
+        "5.0": 0.734
+      },
+      "sae_top_5_test_accuracy": {
+        "1.0": 0.825,
+        "5.0": 0.825
+      }
+    },
+    "codeparrot/github-code_results": {
+      "sae_test_accuracy": {
+        "C": 0.9500000476837158,
+        "Python": 0.9880000352859497,
+        "HTML": 0.9860000610351562,
+        "Java": 0.971000075340271,
+        "PHP": 0.9630000591278076
+      },
+      "llm_test_accuracy": {
+        "C": 0.9610000252723694,
+        "Python": 0.9850000739097595,
+        "HTML": 0.9910000562667847,
+        "Java": 0.9650000333786011,
+        "PHP": 0.9570000171661377
+      },
+      "llm_top_1_test_accuracy": {
+        "C": 0.637,
+        "Python": 0.649,
+        "HTML": 0.777,
+        "Java": 0.61,
+        "PHP": 0.605
+      },
+      "llm_top_2_test_accuracy": {
+        "C": 0.673,
+        "Python": 0.674,
+        "HTML": 0.789,
+        "Java": 0.684,
+        "PHP": 0.652
+      },
+      "llm_top_5_test_accuracy": {
+        "C": 0.76,
+        "Python": 0.728,
+        "HTML": 0.902,
+        "Java": 0.726,
+        "PHP": 0.695
+      },
+      "sae_top_1_test_accuracy": {
+        "C": 0.611,
+        "Python": 0.657,
+        "HTML": 0.839,
+        "Java": 0.703,
+        "PHP": 0.666
+      },
+      "sae_top_2_test_accuracy": {
+        "C": 0.69,
+        "Python": 0.736,
+        "HTML": 0.877,
+        "Java": 0.773,
+        "PHP": 0.655
+      },
+      "sae_top_5_test_accuracy": {
+        "C": 0.706,
+        "Python": 0.777,
+        "HTML": 0.914,
+        "Java": 0.774,
+        "PHP": 0.724
+      }
+    },
+    "fancyzhx/ag_news_results": {
+      "sae_test_accuracy": {
+        "0": 0.9480000734329224,
+        "1": 0.987000048160553,
+        "2": 0.9380000233650208,
+        "3": 0.9580000638961792
+      },
+      "llm_test_accuracy": {
+        "0": 0.9450000524520874,
+        "1": 0.9880000352859497,
+        "2": 0.9330000281333923,
+        "3": 0.9490000605583191
+      },
+      "llm_top_1_test_accuracy": {
+        "0": 0.677,
+        "1": 0.687,
+        "2": 0.677,
+        "3": 0.647
+      },
+      "llm_top_2_test_accuracy": {
+        "0": 0.802,
+        "1": 0.791,
+        "2": 0.685,
+        "3": 0.755
+      },
+      "llm_top_5_test_accuracy": {
+        "0": 0.815,
+        "1": 0.874,
+        "2": 0.752,
+        "3": 0.842
+      },
+      "sae_top_1_test_accuracy": {
+        "0": 0.697,
+        "1": 0.705,
+        "2": 0.688,
+        "3": 0.661
+      },
+      "sae_top_2_test_accuracy": {
+        "0": 0.732,
+        "1": 0.785,
+        "2": 0.716,
+        "3": 0.741
+      },
+      "sae_top_5_test_accuracy": {
+        "0": 0.823,
+        "1": 0.869,
+        "2": 0.748,
+        "3": 0.773
+      }
+    },
+    "Helsinki-NLP/europarl_results": {
+      "sae_test_accuracy": {
+        "en": 1.0,
+        "fr": 1.0,
+        "de": 1.0,
+        "es": 0.999000072479248,
+        "nl": 1.0
+      },
+      "llm_test_accuracy": {
+        "en": 0.999000072479248,
+        "fr": 1.0,
+        "de": 0.999000072479248,
+        "es": 1.0,
+        "nl": 0.999000072479248
+      },
+      "llm_top_1_test_accuracy": {
+        "en": 0.737,
+        "fr": 0.578,
+        "de": 0.744,
+        "es": 0.49,
+        "nl": 0.629
+      },
+      "llm_top_2_test_accuracy": {
+        "en": 0.834,
+        "fr": 0.589,
+        "de": 0.824,
+        "es": 0.906,
+        "nl": 0.739
+      },
+      "llm_top_5_test_accuracy": {
+        "en": 0.899,
+        "fr": 0.903,
+        "de": 0.909,
+        "es": 0.981,
+        "nl": 0.876
+      },
+      "sae_top_1_test_accuracy": {
+        "en": 0.791,
+        "fr": 0.658,
+        "de": 0.722,
+        "es": 0.677,
+        "nl": 0.81
+      },
+      "sae_top_2_test_accuracy": {
+        "en": 0.863,
+        "fr": 0.691,
+        "de": 0.761,
+        "es": 0.713,
+        "nl": 0.818
+      },
+      "sae_top_5_test_accuracy": {
+        "en": 0.925,
+        "fr": 0.817,
+        "de": 0.845,
+        "es": 0.75,
+        "nl": 0.889
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "sae_id": "random_sae_gemma2_2b_layer12_k160_dec_freeze_1.0_iso_jpr_trainer_2",
+  "n_runs": 3,
+  "n_batches_per_run": 5,
+  "eval_result_metrics": {
+    "reconstruction_quality": {
+      "explained_variance_mean": 0.5335937500000001,
+      "explained_variance_std": 0.0029231698334171636,
+      "explained_variance_values": [
+        0.534375,
+        0.53671875,
+        0.5296875
+      ]
+    },
+    "sparsity": {
+      "l0_mean": 183.88453776041663,
+      "l0_std": 0.2712349254425402,
+      "l0_values": [
+        183.99697265625,
+        184.1459228515625,
+        183.5107177734375
+      ]
+    }
+  }
+}

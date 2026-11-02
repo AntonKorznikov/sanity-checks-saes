@@ -1,0 +1,25 @@
+{
+  "sae_id": "random_sae_llama3_8b_layer16_k160_dec_freeze_1.0_cov_jpr_trainer_3",
+  "n_runs": 3,
+  "n_batches_per_run": 5,
+  "eval_result_metrics": {
+    "reconstruction_quality": {
+      "explained_variance_mean": 0.0,
+      "explained_variance_std": 0.0,
+      "explained_variance_values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "sparsity": {
+      "l0_mean": 0.0,
+      "l0_std": 0.0,
+      "l0_values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

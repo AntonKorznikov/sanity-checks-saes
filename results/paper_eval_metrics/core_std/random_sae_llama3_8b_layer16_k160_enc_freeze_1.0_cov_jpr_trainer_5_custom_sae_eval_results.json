@@ -1,0 +1,25 @@
+{
+  "sae_id": "random_sae_llama3_8b_layer16_k160_enc_freeze_1.0_cov_jpr_trainer_5",
+  "n_runs": 3,
+  "n_batches_per_run": 5,
+  "eval_result_metrics": {
+    "reconstruction_quality": {
+      "explained_variance_mean": 0.4513020833333334,
+      "explained_variance_std": 0.0007365695637359713,
+      "explained_variance_values": [
+        0.45234375,
+        0.45078125,
+        0.45078125
+      ]
+    },
+    "sparsity": {
+      "l0_mean": 172.62598470052083,
+      "l0_std": 0.29006691835660886,
+      "l0_values": [
+        173.0234130859375,
+        172.515283203125,
+        172.3392578125
+      ]
+    }
+  }
+}

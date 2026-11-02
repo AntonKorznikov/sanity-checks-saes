@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Local data / runs / checkpoints
+runs/
+runs_old/
+**/tensorboard/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# SAEBench large artifacts (regenerated or copied locally)
+SAEBench/artifacts/
+SAEBench/eval_results/
+SAEBench/eval_results_*/
+SAEBench/temp_sae_load/
+SAEBench/downloaded_saes/
+SAEBench/saedashboard_outputs/
+downloaded_saes/
+
+# Keep the slim paper metrics that ship with the repo
+!results/
+!results/paper_eval_metrics/
+!results/paper_eval_metrics/**
+
+# Secrets / API keys — never commit
+openai_api_key.txt
+**/openai_api_key.txt
+.env
+.env.*
+!.env.example
+!.env.*.example
+.huggingface/
+huggingface_token.txt
+hf_token.txt
+**/hf_token.txt
+
+# Caches
+.cache/
+**/huggingface/
